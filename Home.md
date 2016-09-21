@@ -12,7 +12,7 @@ The next steps are:
   * **ParseTreeNodeMapper**
   * **ParseTreeStructureAdjuster**
   * **QueryTreeTranslator**
-
+5. ...
 
 After 1, the design of user interface can be conducted in parallel with other tasks.
 
