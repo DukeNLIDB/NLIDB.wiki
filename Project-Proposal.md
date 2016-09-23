@@ -11,7 +11,7 @@ We intend to closely follow the paper by Fei Li. The main steps of translating a
 4. Translate the query tree to an SQL query.
 5. During step 2 and 3 there is interactive communication with the user to let the user choose the desired mappings or structures out of ranked choices.
 
-Steps 2 - 4 are the most complicated parts, because we need to code up the grammatical rules that the parse trees should follow to get translated to SQL queries, which requires deep understanding of the SQL language. *Each member of our group will focus on one step among steps 2 - 4.*
+Steps 2 - 4 are the most complicated parts, because we need to code up the grammatical rules that the parse trees should follow to get translated to SQL queries, which requires deep understanding of the SQL language. **Each member of our group will focus on one step among steps 2 - 4.**
 
 We plan to use _Microsoft Academic Search Database_ for testing as in _Fei Li 2014_, but PostgreSQL as our database (since we've learnt to use it in CS516).
 
